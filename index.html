@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo classlar</title>
+    <link rel="stylesheet" href="stayle.css">
+</head>
+<body>
+
+    <header>
+        <div class="left">
+            <div class="logo"><img src="7b9d082dfc490f6d0313520c9a6d28fa002e2d02.png" alt=""></div>
+            <nav>
+                <li><a href="">static </a></li>
+                <li><a href="">relative </a></li>
+                <li><a href="">absolute </a></li>
+                <li><a href=""> fixed </a></li>
+                <li><a href="">sticky </a></li>
+                <li><a href="">z-index</a></li>
+
+            </nav>
+        </div>
+    </header>
+
+<div class="step1">
+    <h1 class="title">Position</h1>
+</div>
+
+    <div class="container">
+
+        <div class="box relative">
+            relative
+            <div class="box absolute">absolute</div>
+        </div>
+
+        <div class="box relative">
+            relative
+            <div class="box absolute center">absolute</div>
+        </div>
+
+        <div class="box relative">
+            relative
+            <div class="box absolute right">absolute</div>
+        </div>
+
+    </div>
+    <section class="info">
+    <h1 class="info-title">Information</h1>
+
+    <div class="info-wrapper">
+
+        <!-- STATIC -->
+        <div class="info-card">
+            <h2>Static</h2>
+            <p>
+                Position default holati static
+                bu holatda top, left, right,
+                bottom, z-index ishlamaydi
+            </p>
+        </div>
+
+        <!-- RELATIVE -->
+        <div class="info-card">
+            <h2>Relative</h2>
+                <div class="example relative-example">
+                <div class="box blue">Первый блок</div>
+                <div class="box green">Второй</div>
+                <div class="box blue">Третий</div>
+                <div class="box blue">Четвертый</div>
+            </div>
+        </div>
+
+        <!-- ABSOLUTE -->
+        <div class="info-card">
+            <h2>Absolute</h2>
+
+            <div class="example absolute-example">
+                <div class="parent">
+                    <div class="child"></div>
+                </div>
+                <p class="abs-text">position: absolute</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <header>
+        <div class="left">
+            <div class="logo"><img src="7b9d082dfc490f6d0313520c9a6d28fa002e2d02.png" alt=""></div>
+            <nav>
+                <li><a href="">top</a></li>
+                <li><a href="">left</a></li>
+                <li><a href="">right</a></li>
+                <li><a href="">bottom</a></li>
+
+            </nav>
+        </div>
+    </header>
+
+
+</body>
+</html>
